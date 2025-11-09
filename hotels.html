@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>酒店预订 - 智旅</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">智旅</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">首页</a>
+                <a href="plan.html">行程规划</a>
+                <a href="destinations.html">目的地</a>
+                <a href="budget.html">预算计算</a>
+                <a href="my-trips.html">我的行程</a>
+                <a href="community.html">社区</a>
+                <a href="hotels.html">酒店</a>
+                <a href="food.html">美食</a>
+                <a href="guides.html">攻略</a>
+            </nav>
+            <a href="profile.html" class="btn-primary" style="text-decoration: none; display: inline-block;">个人中心</a>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>🏨 酒店预订</h1>
+            <p>精选全球优质酒店，享受舒适住宿体验</p>
+        </div>
+    </section>
+
+    <!-- 搜索表单 -->
+    <section class="hotel-search">
+        <div class="search-form-container">
+            <form class="hotel-search-form">
+                <div class="search-field">
+                    <label>📍 目的地</label>
+                    <input type="text" placeholder="城市、地标或酒店名称" value="东京">
+                </div>
+                <div class="search-field">
+                    <label>📅 入住日期</label>
+                    <input type="date">
+                </div>
+                <div class="search-field">
+                    <label>📅 退房日期</label>
+                    <input type="date">
+                </div>
+                <div class="search-field">
+                    <label>👥 入住人数</label>
+                    <select>
+                        <option>1人</option>
+                        <option selected>2人</option>
+                        <option>3人</option>
+                        <option>4人+</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">🔍 搜索酒店</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 酒店列表 -->
+    <section class="hotels-list">
+        <div class="hotels-container">
+            <div class="filter-sidebar">
+                <h3>筛选条件</h3>
+                
+                <div class="filter-group">
+                    <h4>价格区间</h4>
+                    <label><input type="checkbox"> ¥0 - ¥300</label>
+                    <label><input type="checkbox"> ¥300 - ¥600</label>
+                    <label><input type="checkbox"> ¥600 - ¥1000</label>
+                    <label><input type="checkbox"> ¥1000+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>酒店星级</h4>
+                    <label><input type="checkbox"> ⭐⭐⭐⭐⭐ 豪华</label>
+                    <label><input type="checkbox"> ⭐⭐⭐⭐ 高档</label>
+                    <label><input type="checkbox"> ⭐⭐⭐ 舒适</label>
+                    <label><input type="checkbox"> ⭐⭐ 经济</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>设施服务</h4>
+                    <label><input type="checkbox"> 免费WiFi</label>
+                    <label><input type="checkbox"> 游泳池</label>
+                    <label><input type="checkbox"> 健身房</label>
+                    <label><input type="checkbox"> 餐厅</label>
+                    <label><input type="checkbox"> 停车场</label>
+                </div>
+
+                <button class="btn-secondary" style="width: 100%;">重置筛选</button>
+            </div>
+
+            <div class="hotels-grid">
+                <div class="hotel-card-large">
+                    <div class="hotel-image hotel-img-1"></div>
+                    <div class="hotel-details">
+                        <div class="hotel-header">
+                            <div>
+                                <h3>东京帝国酒店</h3>
+                                <div class="hotel-rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="score">9.2 优秀</span>
+                                    <span class="reviews">(1,234条评价)</span>
+                                </div>
+                                <p class="hotel-location">📍 东京都千代田区 · 距离银座500米</p>
+                            </div>
+                            <div class="hotel-price">
+                                <span class="price-label">每晚低至</span>
+                                <span class="price-amount">¥1,280</span>
+                            </div>
+                        </div>
+                        <div class="hotel-features">
+                            <span class="feature">🏊 游泳池</span>
+                            <span class="feature">🍽️ 米其林餐厅</span>
+                            <span class="feature">📶 免费WiFi</span>
+                            <span class="feature">🅿️ 免费停车</span>
+                        </div>
+                        <button class="btn-primary">查看详情</button>
+                    </div>
+                </div>
+
+                <div class="hotel-card-large">
+                    <div class="hotel-image hotel-img-2"></div>
+                    <div class="hotel-details">
+                        <div class="hotel-header">
+                            <div>
+                                <h3>浅草豪景酒店</h3>
+                                <div class="hotel-rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="score">8.7 很好</span>
+                                    <span class="reviews">(856条评价)</span>
+                                </div>
+                                <p class="hotel-location">📍 东京都台东区 · 浅草寺步行5分钟</p>
+                            </div>
+                            <div class="hotel-price">
+                                <span class="price-label">每晚低至</span>
+                                <span class="price-amount">¥680</span>
+                            </div>
+                        </div>
+                        <div class="hotel-features">
+                            <span class="feature">🛁 温泉浴池</span>
+                            <span class="feature">🍜 日式早餐</span>
+                            <span class="feature">📶 免费WiFi</span>
+                            <span class="feature">👘 和服体验</span>
+                        </div>
+                        <button class="btn-primary">查看详情</button>
+                    </div>
+                </div>
+
+                <div class="hotel-card-large">
+                    <div class="hotel-image hotel-img-3"></div>
+                    <div class="hotel-details">
+                        <div class="hotel-header">
+                            <div>
+                                <h3>新宿王子酒店</h3>
+                                <div class="hotel-rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="score">8.5 很好</span>
+                                    <span class="reviews">(2,103条评价)</span>
+                                </div>
+                                <p class="hotel-location">📍 东京都新宿区 · 新宿站步行3分钟</p>
+                            </div>
+                            <div class="hotel-price">
+                                <span class="price-label">每晚低至</span>
+                                <span class="price-amount">¥580</span>
+                            </div>
+                        </div>
+                        <div class="hotel-features">
+                            <span class="feature">🏋️ 健身房</span>
+                            <span class="feature">🍴 自助早餐</span>
+                            <span class="feature">📶 免费WiFi</span>
+                            <span class="feature">🚇 地铁直达</span>
+                        </div>
+                        <button class="btn-primary">查看详情</button>
+                    </div>
+                </div>
+
+                <div class="hotel-card-large">
+                    <div class="hotel-image hotel-img-4"></div>
+                    <div class="hotel-details">
+                        <div class="hotel-header">
+                            <div>
+                                <h3>涩谷商务酒店</h3>
+                                <div class="hotel-rating">
+                                    <span class="stars">⭐⭐⭐</span>
+                                    <span class="score">8.1 好</span>
+                                    <span class="reviews">(567条评价)</span>
+                                </div>
+                                <p class="hotel-location">📍 东京都涩谷区 · 涩谷交叉口200米</p>
+                            </div>
+                            <div class="hotel-price">
+                                <span class="price-label">每晚低至</span>
+                                <span class="price-amount">¥380</span>
+                            </div>
+                        </div>
+                        <div class="hotel-features">
+                            <span class="feature">💼 商务中心</span>
+                            <span class="feature">☕ 咖啡厅</span>
+                            <span class="feature">📶 免费WiFi</span>
+                            <span class="feature">🛏️ 舒适客房</span>
+                        </div>
+                        <button class="btn-primary">查看详情</button>
+                    </div>
+                </div>
+
+                <div class="hotel-card-large">
+                    <div class="hotel-image hotel-img-5"></div>
+                    <div class="hotel-details">
+                        <div class="hotel-header">
+                            <div>
+                                <h3>上野精品酒店</h3>
+                                <div class="hotel-rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="score">8.8 很好</span>
+                                    <span class="reviews">(1,456条评价)</span>
+                                </div>
+                                <p class="hotel-location">📍 东京都台东区 · 上野公园步行8分钟</p>
+                            </div>
+                            <div class="hotel-price">
+                                <span class="price-label">每晚低至</span>
+                                <span class="price-amount">¥720</span>
+                            </div>
+                        </div>
+                        <div class="hotel-features">
+                            <span class="feature">🍜 角房饮品</span>
+                            <span class="feature">🚨 洗衣服务</span>
+                            <span class="feature">📶 免费WiFi</span>
+                            <span class="feature">🚇 近地铁</span>
+                        </div>
+                        <button class="btn-primary">查看详情</button>
+                    </div>
+                </div>
+
+                <div class="hotel-card-large">
+                    <div class="hotel-image hotel-img-6"></div>
+                    <div class="hotel-details">
+                        <div class="hotel-header">
+                            <div>
+                                <h3>銀座东急酒店</h3>
+                                <div class="hotel-rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="score">8.9 很好</span>
+                                    <span class="reviews">(2,341条评价)</span>
+                                </div>
+                                <p class="hotel-location">📍 东京都中央区 · 銀座购物区中心</p>
+                            </div>
+                            <div class="hotel-price">
+                                <span class="price-label">每晚低至</span>
+                                <span class="price-amount">¥880</span>
+                            </div>
+                        </div>
+                        <div class="hotel-features">
+                            <span class="feature">🎉 商务中心</span>
+                            <span class="feature">🍴 多国料理</span>
+                            <span class="feature">📶 免费WiFi</span>
+                            <span class="feature">🛍️ 购物便利</span>
+                        </div>
+                        <button class="btn-primary">查看详情</button>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>关于智旅</h3>
+                <p>智旅是一个基于AI技术的个性化智能旅游行程规划平台，致力于为每位用户提供最优质的旅行体验。</p>
+            </div>
+            <div class="footer-section">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="plan.html">行程规划</a></li>
+                    <li><a href="destinations.html">目的地</a></li>
+                    <li><a href="community.html">社区</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>联系我们</h3>
+                <ul>
+                    <li>📧 contact@zhilv.com</li>
+                    <li>📱 400-123-4567</li>
+                    <li>📍 北京市朝阳区xxx大厦</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="social-links">
+                    <a href="#">微信</a>
+                    <a href="#">微博</a>
+                    <a href="#">抖音</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 智旅旅游规划平台. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>目的地探索 - 智旅</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">智旅</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">首页</a>
+                <a href="plan.html">行程规划</a>
+                <a href="destinations.html">目的地</a>
+                <a href="budget.html">预算计算</a>
+                <a href="my-trips.html">我的行程</a>
+                <a href="community.html">社区</a>
+                <a href="hotels.html">酒店</a>
+                <a href="food.html">美食</a>
+                <a href="guides.html">攻略</a>
+            </nav>
+            <a href="profile.html" class="btn-primary" style="text-decoration: none; display: inline-block;">个人中心</a>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>🌍 探索目的地</h1>
+            <p>发现世界各地的精彩旅游目的地</p>
+        </div>
+    </section>
+
+    <!-- 搜索栏 -->
+    <section class="search-section">
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" placeholder="搜索城市、国家或景点..." class="search-input">
+                <button class="btn-primary">🔍 搜索</button>
+            </div>
+            <div class="filter-tags">
+                <button class="tag active">全部</button>
+                <button class="tag">亚洲</button>
+                <button class="tag">欧洲</button>
+                <button class="tag">美洲</button>
+                <button class="tag">非洲</button>
+                <button class="tag">大洋洲</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 目的地网格 -->
+    <section class="destinations-list">
+        <div class="destinations-container">
+            <div class="destination-card-large">
+                <div class="destination-image-large dest-paris"></div>
+                <div class="destination-content">
+                    <div class="destination-badge">🔥 热门</div>
+                    <h3>法国 · 巴黎</h3>
+                    <p>浪漫之都，拥有埃菲尔铁塔、卢浮宫等世界著名景点</p>
+                    <div class="destination-stats">
+                        <span>⭐ 4.8</span>
+                        <span>💬 12.5k 评论</span>
+                        <span>💰 ¥8,999起</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="destination-card-large">
+                <div class="destination-image-large dest-tokyo"></div>
+                <div class="destination-content">
+                    <div class="destination-badge">推荐</div>
+                    <h3>日本 · 东京</h3>
+                    <p>现代与传统完美融合的国际大都市，美食与文化的天堂</p>
+                    <div class="destination-stats">
+                        <span>⭐ 4.9</span>
+                        <span>💬 18.2k 评论</span>
+                        <span>💰 ¥5,999起</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="destination-card-large">
+                <div class="destination-image-large dest-bali"></div>
+                <div class="destination-content">
+                    <div class="destination-badge">度假胜地</div>
+                    <h3>印度尼西亚 · 巴厘岛</h3>
+                    <p>热带天堂，拥有美丽海滩、梯田和独特的宗教文化</p>
+                    <div class="destination-stats">
+                        <span>⭐ 4.7</span>
+                        <span>💬 9.8k 评论</span>
+                        <span>💰 ¥4,599起</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="destination-card-large">
+                <div class="destination-image-large dest-newyork"></div>
+                <div class="destination-content">
+                    <div class="destination-badge">都市</div>
+                    <h3>美国 · 纽约</h3>
+                    <p>不夜城，汇聚世界文化、艺术、时尚与商业的中心</p>
+                    <div class="destination-stats">
+                        <span>⭐ 4.6</span>
+                        <span>💬 15.3k 评论</span>
+                        <span>💰 ¥12,999起</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="destination-card-large">
+                <div class="destination-image-large dest-dubai"></div>
+                <div class="destination-content">
+                    <div class="destination-badge">奢华</div>
+                    <h3>阿联酋 · 迪拜</h3>
+                    <p>沙漠中的奇迹之城，拥有世界最高建筑和豪华购物体验</p>
+                    <div class="destination-stats">
+                        <span>⭐ 4.8</span>
+                        <span>💬 11.7k 评论</span>
+                        <span>💰 ¥9,999起</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="destination-card-large">
+                <div class="destination-image-large dest-sydney"></div>
+                <div class="destination-content">
+                    <div class="destination-badge">海滨</div>
+                    <h3>澳大利亚 · 悉尼</h3>
+                    <p>南半球的璀璨明珠，拥有歌剧院和美丽的港湾海滩</p>
+                    <div class="destination-stats">
+                        <span>⭐ 4.7</span>
+                        <span>💬 10.2k 评论</span>
+                        <span>💰 ¥11,499起</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="destination-card-large">
+                <div class="destination-image-large dest-london"></div>
+                <div class="destination-content">
+                    <div class="destination-badge">文化</div>
+                    <h3>英国 · 伦敦</h3>
+                    <p>雾都伦敦，拥有大英博物馆、白金汉宫等历史地标</p>
+                    <div class="destination-stats">
+                        <span>⭐ 4.7</span>
+                        <span>💬 14.6k 评论</span>
+                        <span>💰 ¥10,999起</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="destination-card-large">
+                <div class="destination-image-large dest-rome"></div>
+                <div class="destination-content">
+                    <div class="destination-badge">历史</div>
+                    <h3>意大利 · 罗马</h3>
+                    <p>永恒之城，有斗兽场、梵蒂冈等世界遗产</p>
+                    <div class="destination-stats">
+                        <span>⭐ 4.8</span>
+                        <span>💬 13.2k 评论</span>
+                        <span>💰 ¥9,499起</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="destination-card-large">
+                <div class="destination-image-large dest-bangkok"></div>
+                <div class="destination-content">
+                    <div class="destination-badge">性价比</div>
+                    <h3>泰国 · 曼谷</h3>
+                    <p>天使之城，佛教文化、美食和购物天堂</p>
+                    <div class="destination-stats">
+                        <span>⭐ 4.6</span>
+                        <span>💬 16.8k 评论</span>
+                        <span>💰 ¥3,999起</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="destination-card-large">
+                <div class="destination-image-large dest-seoul"></div>
+                <div class="destination-content">
+                    <div class="destination-badge">时尚</div>
+                    <h3>韩国 · 首尔</h3>
+                    <p>韩流文化中心，购物、美妆和美食的天堂</p>
+                    <div class="destination-stats">
+                        <span>⭐ 4.7</span>
+                        <span>💬 12.4k 评论</span>
+                        <span>💰 ¥4,299起</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="destination-card-large">
+                <div class="destination-image-large dest-singapore"></div>
+                <div class="destination-content">
+                    <div class="destination-badge">花园城市</div>
+                    <h3>新加坡 · 狮城</h3>
+                    <p>花园城市，现代化与多元文化完美融合</p>
+                    <div class="destination-stats">
+                        <span>⭐ 4.8</span>
+                        <span>💬 11.5k 评论</span>
+                        <span>💰 ¥5,799起</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>关于智旅</h3>
+                <p>智旅是一个基于AI技术的个性化智能旅游行程规划平台，致力于为每位用户提供最优质的旅行体验。</p>
+            </div>
+            <div class="footer-section">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="plan.html">行程规划</a></li>
+                    <li><a href="destinations.html">目的地</a></li>
+                    <li><a href="community.html">社区</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>联系我们</h3>
+                <ul>
+                    <li>📧 contact@zhilv.com</li>
+                    <li>📱 400-123-4567</li>
+                    <li>📍 北京市朝阳区xxx大厦</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="social-links">
+                    <a href="#">微信</a>
+                    <a href="#">微博</a>
+                    <a href="#">抖音</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 智旅旅游规划平台. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

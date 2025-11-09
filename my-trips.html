@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的行程 - 智旅</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">智旅</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">首页</a>
+                <a href="plan.html">行程规划</a>
+                <a href="destinations.html">目的地</a>
+                <a href="budget.html">预算计算</a>
+                <a href="my-trips.html">我的行程</a>
+                <a href="community.html">社区</a>
+                <a href="hotels.html">酒店</a>
+                <a href="food.html">美食</a>
+                <a href="guides.html">攻略</a>
+            </nav>
+            <a href="profile.html" class="btn-primary" style="text-decoration: none; display: inline-block;">个人中心</a>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>📋 我的行程</h1>
+            <p>管理您所有的旅行计划</p>
+        </div>
+    </section>
+
+    <!-- 行程筛选 -->
+    <section class="trips-filter">
+        <div class="filter-container">
+            <button class="filter-btn active">全部行程</button>
+            <button class="filter-btn">即将出发</button>
+            <button class="filter-btn">进行中</button>
+            <button class="filter-btn">已完成</button>
+            <a href="plan.html" class="btn-primary" style="text-decoration: none; margin-left: auto;">+ 创建新行程</a>
+        </div>
+    </section>
+
+    <!-- 行程列表 -->
+    <section class="trips-list">
+        <div class="trips-container">
+            <div class="trip-card">
+                <div class="trip-header">
+                    <div class="trip-badge upcoming">即将出发</div>
+                    <div class="trip-menu">⋮</div>
+                </div>
+                <h3>🗾 日本东京7日深度游</h3>
+                <div class="trip-info">
+                    <div class="info-item">
+                        <span class="icon">📅</span>
+                        <span>2025-11-15 至 2025-11-21</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">👥</span>
+                        <span>2人</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">💰</span>
+                        <span>预算: ¥12,000</span>
+                    </div>
+                </div>
+                <div class="trip-highlights">
+                    <span class="highlight-tag">浅草寺</span>
+                    <span class="highlight-tag">富士山</span>
+                    <span class="highlight-tag">秋叶原</span>
+                    <span class="highlight-tag">+5个景点</span>
+                </div>
+                <div class="trip-actions">
+                    <button class="btn-secondary">查看详情</button>
+                    <button class="btn-primary">编辑行程</button>
+                </div>
+            </div>
+
+            <div class="trip-card">
+                <div class="trip-header">
+                    <div class="trip-badge planning">规划中</div>
+                    <div class="trip-menu">⋮</div>
+                </div>
+                <h3>🗼 浪漫巴黎5日游</h3>
+                <div class="trip-info">
+                    <div class="info-item">
+                        <span class="icon">📅</span>
+                        <span>2025-12-20 至 2025-12-24</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">👥</span>
+                        <span>2人</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">💰</span>
+                        <span>预算: ¥18,000</span>
+                    </div>
+                </div>
+                <div class="trip-highlights">
+                    <span class="highlight-tag">埃菲尔铁塔</span>
+                    <span class="highlight-tag">卢浮宫</span>
+                    <span class="highlight-tag">凡尔赛宫</span>
+                    <span class="highlight-tag">+3个景点</span>
+                </div>
+                <div class="trip-actions">
+                    <button class="btn-secondary">查看详情</button>
+                    <button class="btn-primary">继续规划</button>
+                </div>
+            </div>
+
+            <div class="trip-card">
+                <div class="trip-header">
+                    <div class="trip-badge completed">已完成</div>
+                    <div class="trip-menu">⋮</div>
+                </div>
+                <h3>🏖️ 巴厘岛度假6日</h3>
+                <div class="trip-info">
+                    <div class="info-item">
+                        <span class="icon">📅</span>
+                        <span>2025-09-10 至 2025-09-15</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">👥</span>
+                        <span>4人</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">💰</span>
+                        <span>实际: ¥9,200</span>
+                    </div>
+                </div>
+                <div class="trip-highlights">
+                    <span class="highlight-tag">乌布梯田</span>
+                    <span class="highlight-tag">海神庙</span>
+                    <span class="highlight-tag">水明漾海滩</span>
+                    <span class="highlight-tag">+4个景点</span>
+                </div>
+                <div class="trip-actions">
+                    <button class="btn-secondary">查看回忆</button>
+                    <button class="btn-primary">分享游记</button>
+                </div>
+            </div>
+
+            <div class="trip-card">
+                <div class="trip-header">
+                    <div class="trip-badge completed">已完成</div>
+                    <div class="trip-menu">⋮</div>
+                </div>
+                <h3>🏔️ 瑞士阿尔卑斯山8日</h3>
+                <div class="trip-info">
+                    <div class="info-item">
+                        <span class="icon">📅</span>
+                        <span>2025-07-05 至 2025-07-12</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">👥</span>
+                        <span>2人</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">💰</span>
+                        <span>实际: ¥25,600</span>
+                    </div>
+                </div>
+                <div class="trip-highlights">
+                    <span class="highlight-tag">少女峰</span>
+                    <span class="highlight-tag">马特洪峰</span>
+                    <span class="highlight-tag">琉森湖</span>
+                    <span class="highlight-tag">+6个景点</span>
+                </div>
+                <div class="trip-actions">
+                    <button class="btn-secondary">查看回忆</button>
+                    <button class="btn-primary">再次规划</button>
+                </div>
+            </div>
+
+            <div class="trip-card">
+                <div class="trip-header">
+                    <div class="trip-badge upcoming">即将出发</div>
+                    <div class="trip-menu">⋮</div>
+                </div>
+                <h3>🌴 泰国曼谷-清迈-普吉岛10日</h3>
+                <div class="trip-info">
+                    <div class="info-item">
+                        <span class="icon">📅</span>
+                        <span>2025-12-01 至 2025-12-10</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">👥</span>
+                        <span>4人</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">💰</span>
+                        <span>预算: ¥16,000</span>
+                    </div>
+                </div>
+                <div class="trip-highlights">
+                    <span class="highlight-tag">大皇宫</span>
+                    <span class="highlight-tag">白庙</span>
+                    <span class="highlight-tag">浮潜</span>
+                    <span class="highlight-tag">+7个景点</span>
+                </div>
+                <div class="trip-actions">
+                    <button class="btn-secondary">查看详情</button>
+                    <button class="btn-primary">编辑行程</button>
+                </div>
+            </div>
+
+            <div class="trip-card">
+                <div class="trip-header">
+                    <div class="trip-badge planning">规划中</div>
+                    <div class="trip-menu">⋮</div>
+                </div>
+                <h3>🌏 澳大利亚东海岸12日</h3>
+                <div class="trip-info">
+                    <div class="info-item">
+                        <span class="icon">📅</span>
+                        <span>2026-02-10 至 2026-02-21</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">👥</span>
+                        <span>3人</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">💰</span>
+                        <span>预算: ¥32,000</span>
+                    </div>
+                </div>
+                <div class="trip-highlights">
+                    <span class="highlight-tag">悉尼歌剧院</span>
+                    <span class="highlight-tag">大堡礁</span>
+                    <span class="highlight-tag">黄金海岸</span>
+                    <span class="highlight-tag">+8个景点</span>
+                </div>
+                <div class="trip-actions">
+                    <button class="btn-secondary">查看详情</button>
+                    <button class="btn-primary">继续规划</button>
+                </div>
+            </div>
+
+            <div class="trip-card">
+                <div class="trip-header">
+                    <div class="trip-badge completed">已完成</div>
+                    <div class="trip-menu">⋮</div>
+                </div>
+                <h3>🌏 新加坡-马来西亚双国游</h3>
+                <div class="trip-info">
+                    <div class="info-item">
+                        <span class="icon">📅</span>
+                        <span>2025-08-15 至 2025-08-21</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">👥</span>
+                        <span>2人</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">💰</span>
+                        <span>实际: ¥8,500</span>
+                    </div>
+                </div>
+                <div class="trip-highlights">
+                    <span class="highlight-tag">滨海湾</span>
+                    <span class="highlight-tag">双子塔</span>
+                    <span class="highlight-tag">云顶高原</span>
+                    <span class="highlight-tag">+5个景点</span>
+                </div>
+                <div class="trip-actions">
+                    <button class="btn-secondary">查看回忆</button>
+                    <button class="btn-primary">分享游记</button>
+                </div>
+            </div>
+
+            <div class="trip-card">
+                <div class="trip-header">
+                    <div class="trip-badge completed">已完成</div>
+                    <div class="trip-menu">⋮</div>
+                </div>
+                <h3>🍒 韩国首尔-济州岛5日</h3>
+                <div class="trip-info">
+                    <div class="info-item">
+                        <span class="icon">📅</span>
+                        <span>2025-06-20 至 2025-06-24</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">👥</span>
+                        <span>1人</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">💰</span>
+                        <span>实际: ¥4,800</span>
+                    </div>
+                </div>
+                <div class="trip-highlights">
+                    <span class="highlight-tag">明洞</span>
+                    <span class="highlight-tag">弘大</span>
+                    <span class="highlight-tag">汉拿山</span>
+                    <span class="highlight-tag">+4个景点</span>
+                </div>
+                <div class="trip-actions">
+                    <button class="btn-secondary">查看回忆</button>
+                    <button class="btn-primary">再次规划</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>关于智旅</h3>
+                <p>智旅是一个基于AI技术的个性化智能旅游行程规划平台，致力于为每位用户提供最优质的旅行体验。</p>
+            </div>
+            <div class="footer-section">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="plan.html">行程规划</a></li>
+                    <li><a href="destinations.html">目的地</a></li>
+                    <li><a href="community.html">社区</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>联系我们</h3>
+                <ul>
+                    <li>📧 contact@zhilv.com</li>
+                    <li>📱 400-123-4567</li>
+                    <li>📍 北京市朝阳区xxx大厦</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="social-links">
+                    <a href="#">微信</a>
+                    <a href="#">微博</a>
+                    <a href="#">抖音</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 智旅旅游规划平台. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

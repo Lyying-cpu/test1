@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智旅 - 个性化智能旅游行程规划平台</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">智旅</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">首页</a>
+                <a href="plan.html">行程规划</a>
+                <a href="destinations.html">目的地</a>
+                <a href="budget.html">预算计算</a>
+                <a href="my-trips.html">我的行程</a>
+                <a href="community.html">社区</a>
+                <a href="hotels.html">酒店</a>
+                <a href="food.html">美食</a>
+                <a href="guides.html">攻略</a>
+            </nav>
+            <a href="profile.html" class="btn-primary" style="text-decoration: none; display: inline-block;">个人中心</a>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 英雄区 -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                智能规划您的<span class="highlight">梦想旅程</span>
+            </h1>
+            <p class="hero-subtitle">
+                基于AI技术，为您量身定制个性化旅游行程<br>
+                让每一次旅行都成为难忘的回忆
+            </p>
+            <div class="hero-buttons">
+                <a href="plan.html" class="btn-large btn-primary" style="text-decoration: none; display: inline-block;">立即开始</a>
+                <a href="#features" class="btn-large btn-secondary" style="text-decoration: none; display: inline-block;">了解更多</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card card-1">🗺️ 智能路线规划</div>
+            <div class="floating-card card-2">🏨 精选住宿推荐</div>
+            <div class="floating-card card-3">🍜 美食探索</div>
+        </div>
+    </section>
+
+    <!-- 功能特色 -->
+    <section class="features" id="features">
+        <div class="section-header">
+            <h2>为什么选择智旅？</h2>
+            <p>强大的AI引擎，为您提供最优质的旅行规划体验</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <h3>AI智能规划</h3>
+                <p>基于机器学习算法，根据您的偏好智能生成最优旅游路线</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>个性化定制</h3>
+                <p>考虑预算、时间、兴趣爱好等因素，打造专属您的旅行方案</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>实时同步</h3>
+                <p>多设备云同步，随时随地查看和修改您的行程安排</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>预算优化</h3>
+                <p>智能控制旅行成本，在预算内获得最佳体验</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌐</div>
+                <h3>全球覆盖</h3>
+                <p>覆盖全球200+国家和地区，海量景点信息库</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <h3>社区分享</h3>
+                <p>与旅行达人交流经验，发现更多精彩旅程</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热门目的地 -->
+    <section class="destinations" id="destinations">
+        <div class="section-header">
+            <h2>热门目的地</h2>
+            <p>探索世界各地的精彩景点</p>
+        </div>
+        <div class="destinations-grid">
+            <div class="destination-card">
+                <div class="destination-image dest-1"></div>
+                <div class="destination-info">
+                    <h3>巴黎</h3>
+                    <p>🇫🇷 法国</p>
+                    <span class="price">¥8,999起</span>
+                </div>
+            </div>
+            <div class="destination-card">
+                <div class="destination-image dest-2"></div>
+                <div class="destination-info">
+                    <h3>东京</h3>
+                    <p>🇯🇵 日本</p>
+                    <span class="price">¥5,999起</span>
+                </div>
+            </div>
+            <div class="destination-card">
+                <div class="destination-image dest-3"></div>
+                <div class="destination-info">
+                    <h3>纽约</h3>
+                    <p>🇺🇸 美国</p>
+                    <span class="price">¥12,999起</span>
+                </div>
+            </div>
+            <div class="destination-card">
+                <div class="destination-image dest-4"></div>
+                <div class="destination-info">
+                    <h3>巴厘岛</h3>
+                    <p>🇮🇩 印度尼西亚</p>
+                    <span class="price">¥4,599起</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 数据统计 -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-number" data-target="150000">0</div>
+                <div class="stat-label">注册用户</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🗺️</div>
+                <div class="stat-number" data-target="50000">0</div>
+                <div class="stat-label">规划行程</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🌍</div>
+                <div class="stat-number" data-target="200">0</div>
+                <div class="stat-label">覆盖国家</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">⭐</div>
+                <div class="stat-number" data-target="98">0</div>
+                <div class="stat-label">满意度%</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 为什么选择我们 -->
+    <section class="why-choose-us">
+        <div class="why-container">
+            <div class="why-header">
+                <h2>为什么选择智旅？</h2>
+                <p>我们不仅是行程规划工具，更是您的智能旅行管家</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-item">
+                    <div class="why-number">01</div>
+                    <h3>AI智能算法</h3>
+                    <p>采用深度学习技术，分析百万级旅行数据，为您定制最优路线</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-number">02</div>
+                    <h3>实时价格监控</h3>
+                    <p>24小时追踪机票、酒店价格波动，帮您抓住最佳预订时机</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-number">03</div>
+                    <h3>真实用户评价</h3>
+                    <p>15万+真实用户点评，帮您避坑，找到最适合的旅行方案</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-number">04</div>
+                    <h3>7×24小时客服</h3>
+                    <p>专业客服团队全天候在线，旅途中遇到问题随时为您解决</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热门路线推荐 -->
+    <section class="popular-routes">
+        <div class="section-header">
+            <h2>热门旅行路线</h2>
+            <p>精选全球最受欢迎的旅行线路</p>
+        </div>
+        <div class="routes-container">
+            <div class="route-card">
+                <div class="route-badge">🔥 超值</div>
+                <h3>东京-京都-大阪 7日经典游</h3>
+                <div class="route-highlights">
+                    <span>🏯 浅草寺</span>
+                    <span>🗻 富士山</span>
+                    <span>⛩️ 伏见稻荷</span>
+                    <span>🏰 大阪城</span>
+                </div>
+                <div class="route-info">
+                    <span class="route-duration">⏱️ 7天6晚</span>
+                    <span class="route-price">¥6,999起/人</span>
+                </div>
+                <button class="btn-primary">查看详情</button>
+            </div>
+            <div class="route-card">
+                <div class="route-badge">🌟 推荐</div>
+                <h3>巴黎-普罗旺斯 浪漫法国9日</h3>
+                <div class="route-highlights">
+                    <span>🗼 埃菲尔铁塔</span>
+                    <span>🎨 卢浮宫</span>
+                    <span>🌻 薰衣草田</span>
+                    <span>🍷 酒庄品酒</span>
+                </div>
+                <div class="route-info">
+                    <span class="route-duration">⏱️ 9天8晚</span>
+                    <span class="route-price">¥15,999起/人</span>
+                </div>
+                <button class="btn-primary">查看详情</button>
+            </div>
+            <div class="route-card">
+                <div class="route-badge">🏖️ 度假</div>
+                <h3>巴厘岛-蓝梦岛 海岛度假6日</h3>
+                <div class="route-highlights">
+                    <span>🏄 冲浪体验</span>
+                    <span>🌾 乌布梯田</span>
+                    <span>🛕 海神庙</span>
+                    <span>💆 SPA按摩</span>
+                </div>
+                <div class="route-info">
+                    <span class="route-duration">⏱️ 6天5晚</span>
+                    <span class="route-price">¥4,599起/人</span>
+                </div>
+                <button class="btn-primary">查看详情</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 用户成功案例 -->
+    <section class="success-stories">
+        <div class="section-header">
+            <h2>用户成功案例</h2>
+            <p>看看其他旅行者如何使用智旅规划完美旅程</p>
+        </div>
+        <div class="stories-container">
+            <div class="story-card">
+                <div class="story-avatar">👨</div>
+                <div class="story-content">
+                    <h3>"一次说走就走的日本之旅"</h3>
+                    <p class="story-author">李明 · 上海</p>
+                    <p class="story-text">"临时决定去日本，只有3天时间准备。智旅的AI规划帮我快速制定了7天行程，从东京到京都再到大阪，每个景点都安排得恰到好处。特别是美食推荐太准了！"</p>
+                    <div class="story-stats">
+                        <span>🗺️ 7天行程</span>
+                        <span>💰 节省¥2,000</span>
+                        <span>⭐ 满意度 10/10</span>
+                    </div>
+                </div>
+            </div>
+            <div class="story-card">
+                <div class="story-avatar">👩</div>
+                <div class="story-content">
+                    <h3>"蜜月旅行完美规划"</h3>
+                    <p class="story-author">王芳 · 北京</p>
+                    <p class="story-text">"准备蜜月旅行时对比了很多平台，最终选择了智旅。巴厘岛6天的行程既浪漫又实用，酒店和餐厅推荐都很棒。预算控制功能让我们在不超支的情况下玩得很尽兴。"</p>
+                    <div class="story-stats">
+                        <span>💑 蜜月之旅</span>
+                        <span>💰 预算内完成</span>
+                        <span>⭐ 满意度 10/10</span>
+                    </div>
+                </div>
+            </div>
+            <div class="story-card">
+                <div class="story-avatar">👨</div>
+                <div class="story-content">
+                    <h3>"全家欧洲游圆满成功"</h3>
+                    <p class="story-author">张伟 · 深圳</p>
+                    <p class="story-text">"带着父母和孩子去欧洲，行程规划很头疼。智旅考虑到老人和孩子的需求，行程松紧适度，酒店位置都很方便。15天的旅程非常顺利，全家都很满意！"</p>
+                    <div class="story-stats">
+                        <span>👨‍👩‍👧‍👦 全家出行</span>
+                        <span>🌍 4个国家</span>
+                        <span>⭐ 满意度 10/10</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 最新动态 -->
+    <section class="latest-updates">
+        <div class="updates-container">
+            <div class="updates-header">
+                <h2>📢 最新动态</h2>
+            </div>
+            <div class="updates-grid">
+                <div class="update-item">
+                    <span class="update-date">2025-11-05</span>
+                    <h4>🎉 新增旅行笔记功能</h4>
+                    <p>现在您可以记录每次旅行的美好瞬间，与朋友分享精彩故事</p>
+                </div>
+                <div class="update-item">
+                    <span class="update-date">2025-11-01</span>
+                    <h4>✨ AI推荐算法升级</h4>
+                    <p>更智能的行程规划，更准确的个性化推荐</p>
+                </div>
+                <div class="update-item">
+                    <span class="update-date">2025-10-28</span>
+                    <h4>🌍 新增50个热门目的地</h4>
+                    <p>覆盖更多小众但精彩的旅游地点</p>
+                </div>
+                <div class="update-item">
+                    <span class="update-date">2025-10-25</span>
+                    <h4>💰 预算计算器优化</h4>
+                    <p>新增实时汇率转换和费用对比功能</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ常见问题 -->
+    <section class="faq-section">
+        <div class="section-header">
+            <h2>❓ 常见问题</h2>
+            <p>快速了解智旅平台</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>智旅的行程规划是完全免费的吗？</h4>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>是的！智旅提供完全免费的AI智能行程规划服务。您可以无限制地创建、修改和分享行程。我们通过合作伙伴的预订佣金来维持平台运营。</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>AI推荐的行程可以自定义修改吗？</h4>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>当然可以！AI生成的行程只是建议，您可以随时调整景点顺序、增删内容、修改时间安排。我们的目标是提供灵活且个性化的规划工具。</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>预算计算器的价格准确吗？</h4>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>我们的价格数据来自实时市场调研和合作伙伴提供的真实价格。虽然实际价格可能因季节和预订时间而有所波动，但我们的预估误差通常在10%以内。</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>可以在平台上直接预订酒店和机票吗？</h4>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>目前智旅专注于行程规划服务。我们会为您推荐最佳的酒店和机票选项，并提供链接到可信赖的预订平台（如Booking、携程等）完成预订。</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>如何保证我的个人信息安全？</h4>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>我们非常重视用户隐私。所有个人信息都经过加密存储，绝不会出售或分享给第三方。您可以随时在个人中心查看和管理自己的数据。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 用户评价 -->
+    <section class="reviews" id="reviews">
+        <div class="section-header">
+            <h2>用户评价</h2>
+            <p>来自真实用户的反馈</p>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">
+                    "智旅帮我规划了一次完美的日本之旅，所有景点安排得井井有条，节省了大量时间！"
+                </p>
+                <div class="reviewer">
+                    <div class="avatar">👨</div>
+                    <div>
+                        <h4>张先生</h4>
+                        <span>上海</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">
+                    "作为一个旅行爱好者，智旅的个性化推荐功能让我发现了很多小众但精彩的景点。"
+                </p>
+                <div class="reviewer">
+                    <div class="avatar">👩</div>
+                    <div>
+                        <h4>李女士</h4>
+                        <span>北京</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">
+                    "预算控制功能太实用了！在有限的预算内玩得很尽兴，强烈推荐给大家。"
+                </p>
+                <div class="reviewer">
+                    <div class="avatar">👨</div>
+                    <div>
+                        <h4>王先生</h4>
+                        <span>深圳</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 合作伙伴 -->
+    <section class="partners-section">
+        <div class="section-header">
+            <h2>合作伙伴</h2>
+            <p>与全球顶级旅游服务提供商合作</p>
+        </div>
+        <div class="partners-container">
+            <div class="partner-logo">🏫 Booking</div>
+            <div class="partner-logo">✈️ Skyscanner</div>
+            <div class="partner-logo">🏨 Airbnb</div>
+            <div class="partner-logo">🌏 TripAdvisor</div>
+            <div class="partner-logo">🚇 携程</div>
+            <div class="partner-logo">🏝️ 马蜂窝</div>
+        </div>
+    </section>
+
+    <!-- CTA区域 -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <h2>开启您的梦想之旅</h2>
+            <p>加入15万旅行者，用智旅规划完美行程</p>
+            <div class="cta-buttons">
+                <a href="plan.html" class="btn-large btn-primary" style="text-decoration: none; display: inline-block;">免费开始规划</a>
+                <a href="community.html" class="btn-large btn-secondary" style="text-decoration: none; display: inline-block;">加入社区</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>关于智旅</h3>
+                <p>智旅是一个基于AI技术的个性化智能旅游行程规划平台，致力于为每位用户提供最优质的旅行体验。</p>
+            </div>
+            <div class="footer-section">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#features">功能特色</a></li>
+                    <li><a href="#destinations">热门目的地</a></li>
+                    <li><a href="#reviews">用户评价</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>联系我们</h3>
+                <ul>
+                    <li>📧 contact@zhilv.com</li>
+                    <li>📱 400-123-4567</li>
+                    <li>📍 北京市朝阳区xxx大厦</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="social-links">
+                    <a href="#">微信</a>
+                    <a href="#">微博</a>
+                    <a href="#">抖音</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 智旅旅游规划平台. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

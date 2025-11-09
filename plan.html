@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>行程规划 - 智旅</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">智旅</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">首页</a>
+                <a href="plan.html">行程规划</a>
+                <a href="destinations.html">目的地</a>
+                <a href="budget.html">预算计算</a>
+                <a href="my-trips.html">我的行程</a>
+                <a href="community.html">社区</a>
+                <a href="hotels.html">酒店</a>
+                <a href="food.html">美食</a>
+                <a href="guides.html">攻略</a>
+            </nav>
+            <a href="profile.html" class="btn-primary" style="text-decoration: none; display: inline-block;">个人中心</a>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>🗺️ 智能行程规划</h1>
+            <p>让AI帮您规划完美的旅行路线</p>
+        </div>
+    </section>
+
+    <!-- 行程规划表单 -->
+    <section class="plan-section">
+        <div class="plan-container">
+            <div class="plan-form-card">
+                <h2>开始规划您的旅程</h2>
+                <form class="trip-form">
+                    <div class="form-group">
+                        <label for="destination">目的地</label>
+                        <input type="text" id="destination" placeholder="输入您想去的城市或国家" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="start-date">出发日期</label>
+                            <input type="date" id="start-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="end-date">返回日期</label>
+                            <input type="date" id="end-date" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="travelers">旅行人数</label>
+                            <select id="travelers">
+                                <option value="1">1人</option>
+                                <option value="2">2人</option>
+                                <option value="3-5">3-5人</option>
+                                <option value="6+">6人以上</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">预算范围</label>
+                            <select id="budget">
+                                <option value="low">经济型 (¥3000以下)</option>
+                                <option value="medium">舒适型 (¥3000-8000)</option>
+                                <option value="high">豪华型 (¥8000以上)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>旅行风格</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" value="culture"> 文化历史</label>
+                            <label><input type="checkbox" value="nature"> 自然风光</label>
+                            <label><input type="checkbox" value="food"> 美食探索</label>
+                            <label><input type="checkbox" value="adventure"> 冒险刺激</label>
+                            <label><input type="checkbox" value="relax"> 休闲度假</label>
+                            <label><input type="checkbox" value="shopping"> 购物娱乐</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">特殊需求</label>
+                        <textarea id="notes" rows="4" placeholder="告诉我们您的特殊需求或偏好..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-large btn-primary" style="width: 100%;">🚀 生成智能行程</button>
+                </form>
+            </div>
+
+            <!-- 推荐行程模板 -->
+            <div class="plan-templates">
+                <h3>热门行程模板</h3>
+                <div class="templates-grid">
+                    <div class="template-card">
+                        <div class="template-icon">🗼</div>
+                        <h4>浪漫巴黎5日游</h4>
+                        <p>埃菲尔铁塔、卢浮宫、塞纳河...</p>
+                        <button class="btn-secondary">使用模板</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">🗾</div>
+                        <h4>东京深度7日游</h4>
+                        <p>浅草寺、富士山、秋叶原...</p>
+                        <button class="btn-secondary">使用模板</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">🏖️</div>
+                        <h4>巴厘岛度假6日</h4>
+                        <p>海滩冲浪、乌布梯田、水明漾...</p>
+                        <button class="btn-secondary">使用模板</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">🏔️</div>
+                        <h4>瑞士阿尔卑斯山</h4>
+                        <p>少女峰、马特洪峰、琉森湖...</p>
+                        <button class="btn-secondary">使用模板</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">🗽</div>
+                        <h4>纽约都市之旅</h4>
+                        <p>自由女神、中央公园、时代广场...</p>
+                        <button class="btn-se4condary">使用模板</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">🕌</div>
+                        <h4>迪拜奢华体验</h4>
+                        <p>哈利法塔、帆船酒店、沙漠冲沙...</p>
+                        <button class="btn-secondary">使用模板</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">🐨</div>
+                        <h4>澳洲东海岸10日</h4>
+                        <p>悉尼、黄金海岸、大堡礁...</p>
+                        <button class="btn-secondary">使用模板</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">🍝</div>
+                        <h4>意大利艺术之旅</h4>
+                        <p>罗马、佛罗伦萨、威尼斯...</p>
+                        <button class="btn-secondary">使用模板</button>
+                    </div>
+                </div>
+                
+                <div class="smart-recommend">
+                    <h3>💡 智能推荐</h3>
+                    <div class="recommend-tips">
+                        <div class="tip-item">
+                            <span class="tip-icon">🌸</span>
+                            <div>
+                                <strong>最佳旅行季节</strong>
+                                <p>根据您选择的目的地，3-5月和9-11月是最佳旅行时间</p>
+                            </div>
+                        </div>
+                        <div class="tip-item">
+                            <span class="tip-icon">💰</span>
+                            <div>
+                                <strong>预算优化建议</strong>
+                                <p>提前30-60天预订可节省20-40%的费用</p>
+                            </div>
+                        </div>
+                        <div class="tip-item">
+                            <span class="tip-icon">📅</span>
+                            <div>
+                                <strong>行程天数推荐</strong>
+                                <p>建议安排7-10天，可以更深度体验当地文化</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 快速规划指南 -->
+    <section class="quick-guide">
+        <div class="guide-container">
+            <div class="section-header">
+                <h2>💡 快速规划指南</h2>
+                <p>一分钟了解如何制定完美行程</p>
+            </div>
+            <div class="guide-grid">
+                <div class="guide-card">
+                    <div class="guide-icon">🎯</div>
+                    <h3>确定旅行目标</h3>
+                    <p>明确您的旅行目的和期望</p>
+                    <div class="guide-tips">
+                        <div class="tip">• 想看什么？（自然、人文、美食）</div>
+                        <div class="tip">• 怎么玩？（深度游、打卡游）</div>
+                        <div class="tip">• 和谁一起？（独自、情侣、家庭）</div>
+                    </div>
+                </div>
+                <div class="guide-card">
+                    <div class="guide-icon">📅</div>
+                    <h3>选择合适时间</h3>
+                    <p>根据目的地气候和活动选日期</p>
+                    <div class="guide-tips">
+                        <div class="tip">• 避开旅游旺季，价格更优惠</div>
+                        <div class="tip">• 关注当地节庆和特殊活动</div>
+                        <div class="tip">• 考虑天气因素和最佳观赏期</div>
+                    </div>
+                </div>
+                <div class="guide-card">
+                    <div class="guide-icon">💰</div>
+                    <h3>合理规划预算</h3>
+                    <p>控制成本，确保旅行质量</p>
+                    <div class="guide-tips">
+                        <div class="tip">• 提前预订享受早鸟优惠</div>
+                        <div class="tip">• 留出20%弹性预算应对突发</div>
+                        <div class="tip">• 关注当地消费水平和汇率</div>
+                    </div>
+                </div>
+                <div class="guide-card">
+                    <div class="guide-icon">🗺️</div>
+                    <h3>设计合理路线</h3>
+                    <p>优化景点顺序，节省时间</p>
+                    <div class="guide-tips">
+                        <div class="tip">• 相近景点安排在同一天</div>
+                        <div class="tip">• 预留弹性时间，不要排太满</div>
+                        <div class="tip">• 考虑交通方式和通勤时间</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热门景点推荐 -->
+    <section class="popular-attractions">
+        <div class="attractions-container">
+            <div class="section-header">
+                <h2>🌟 本月热门景点推荐</h2>
+                <p>根据当前季节推荐最佳旅游目的地</p>
+            </div>
+            <div class="attractions-slider">
+                <div class="attraction-item">
+                    <div class="attraction-image attr-img-1"></div>
+                    <div class="attraction-overlay">
+                        <div class="attraction-tag">🍂 秋季推荐</div>
+                        <h3>京都红叶季</h3>
+                        <p class="location">📍 日本 · 京都</p>
+                        <p class="description">11月是最佳观赏红叶时节，岚山、东福寺等地景色绝美</p>
+                        <div class="attraction-info">
+                            <span>🌡️ 8-18°C</span>
+                            <span>💰 ¥6,000起</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-item">
+                    <div class="attraction-image attr-img-2"></div>
+                    <div class="attraction-overlay">
+                        <div class="attraction-tag">❄️ 冬季特色</div>
+                        <h3>北海道温泉雪景</h3>
+                        <p class="location">📍 日本 · 北海道</p>
+                        <p class="description">泡温泉、赏雪景、品海鲜，冬季的浪漫之旅</p>
+                        <div class="attraction-info">
+                            <span>🌡️ -5-5°C</span>
+                            <span>💰 ¥7,500起</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-item">
+                    <div class="attraction-image attr-img-3"></div>
+                    <div class="attraction-overlay">
+                        <div class="attraction-tag">🌴 阳光海滩</div>
+                        <h3>泰国普吉岛</h3>
+                        <p class="location">📍 泰国 · 普吉</p>
+                        <p class="description">碧海蓝天，浮潜天堂，逃离寒冷的最佳选择</p>
+                        <div class="attraction-info">
+                            <span>🌡️ 25-32°C</span>
+                            <span>💰 ¥4,500起</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-item">
+                    <div class="attraction-image attr-img-4"></div>
+                    <div class="attraction-overlay">
+                        <div class="attraction-tag">🏛️ 文化之旅</div>
+                        <h3>意大利艺术三角</h3>
+                        <p class="location">📍 意大利</p>
+                        <p class="description">罗马、佛罗伦萨、威尼斯，文艺复兴的摇篮</p>
+                        <div class="attraction-info">
+                            <span>🌡️ 10-20°C</span>
+                            <span>💰 ¥9,000起</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 行程规划技巧 -->
+    <section class="planning-tips">
+        <div class="tips-container">
+            <div class="section-header">
+                <h2>📚 行程规划实用技巧</h2>
+                <p>专业旅行达人的经验分享</p>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <span class="tip-icon-large">⏰</span>
+                        <h3>时间分配技巧</h3>
+                    </div>
+                    <ul class="tip-list">
+                        <li>🌅 上午：参观热门景点，避开人流高峰</li>
+                        <li>🍴 中午：尝试当地美食，体验文化</li>
+                        <li>🌆 下午：游览小众景点或休闲活动</li>
+                        <li>🌃 晚上：体验夜生活或观赏夜景</li>
+                        <li>🛏️ 每3-4天安排一个休闲日</li>
+                    </ul>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <span class="tip-icon-large">📦</span>
+                        <h3>行李打包要点</h3>
+                    </div>
+                    <ul class="tip-list">
+                        <li>📝 制作清单，避免遭漏重要物品</li>
+                        <li>👚 准备舒适的鞋子，少带衣物</li>
+                        <li>💊 常用药品、防晒露必不可少</li>
+                        <li>🔌 充电器、转换插头要带齐</li>
+                        <li>📷 相机、手机，记录美好瞬间</li>
+                    </ul>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <span class="tip-icon-large">💳</span>
+                        <h3>预算控制秘籍</h3>
+                    </div>
+                    <ul class="tip-list">
+                        <li>🏨 住宿占预算35-40%，提前预订</li>
+                        <li>✈️ 机票占预算30-35%，关注特价</li>
+                        <li>🍜 餐饮占预算20-25%，尝试当地美食</li>
+                        <li>🎫 门票占预算10-15%，套票更划算</li>
+                        <li>🛒 预留弹性预算20%应对突发</li>
+                    </ul>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <span class="tip-icon-large">⚠️</span>
+                        <h3>常见错误避免</h3>
+                    </div>
+                    <ul class="tip-list">
+                        <li>❌ 行程排太满，每天疲于奔命</li>
+                        <li>❌ 只去热门景点，错过小众美景</li>
+                        <li>❌ 不研究当地交通，浪费时间</li>
+                        <li>❌ 忽视天气预报，影响行程</li>
+                        <li>❌ 不买旅行保险，风险太高</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 规划步骤指引 -->
+    <section class="planning-steps">
+        <div class="steps-container">
+            <div class="section-header">
+                <h2>📝 四步规划完美行程</h2>
+                <p>跟随智能指引，轻松制定旅行计划</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">🎯</div>
+                    <h3>设定目标</h3>
+                    <p>选择目的地、日期和预算，告诉我们您的旅行偏好</p>
+                    <ul class="step-details">
+                        <li>✓ 确定目的地和旅行时间</li>
+                        <li>✓ 设置预算范围</li>
+                        <li>✓ 选择旅行风格</li>
+                    </ul>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">🤖</div>
+                    <h3>AI智能生成</h3>
+                    <p>我们的AI根据您的偏好，智能生成个性化行程</p>
+                    <ul class="step-details">
+                        <li>✓ 景点智能匹配</li>
+                        <li>✓ 路线优化规划</li>
+                        <li>✓ 时间合理分配</li>
+                    </ul>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">✂️</div>
+                    <h3>个性化调整</h3>
+                    <p>随心调整行程细节，打造专属于您的旅程</p>
+                    <ul class="step-details">
+                        <li>✓ 添加/删除景点</li>
+                        <li>✓ 调整行程顺序</li>
+                        <li>✓ 修改时间安排</li>
+                    </ul>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">🎉</div>
+                    <h3>开始旅程</h3>
+                    <p>保存行程，随时查看，开始您的完美旅程</p>
+                    <ul class="step-details">
+                        <li>✓ 导出PDF/Excel</li>
+                        <li>✓ 分享给同行者</li>
+                        <li>✓ 实时同步更新</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成功案例展示 -->
+    <section class="success-cases">
+        <div class="cases-container">
+            <div class="section-header">
+                <h2>✨ 用户成功案例</h2>
+                <p>看看他们如何使用智旅规划完美旅程</p>
+            </div>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <div class="case-image case-1"></div>
+                    <div class="case-content">
+                        <div class="case-tag">💑 蜜月之旅</div>
+                        <h4>“巴厘岛浪漫之旅，每个细节都完美”</h4>
+                        <p class="case-author">李女士 · 北京</p>
+                        <p class="case-desc">智旅的AI规划帮我们选了最适合看日落的沙滩，最浪漫的餐厅，还推荐了小众但超美的景点。</p>
+                        <div class="case-stats">
+                            <span>💰 预算内完成</span>
+                            <span>⭐ 5星评价</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-image case-2"></div>
+                    <div class="case-content">
+                        <div class="case-tag">👨‍👩‍👧‍👦 家庭旅行</div>
+                        <h4>“全家欧洲游，老少皆宜的完美行程”</h4>
+                        <p class="case-author">张先生 · 深圳</p>
+                        <p class="case-desc">带着父母和孩子，行程既不太累又能看到精华景点。酒店位置也特别方便，考虑得很周全。</p>
+                        <div class="case-stats">
+                            <span>🌍 4个国家</span>
+                            <span>⭐ 5星评价</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-image case-3"></div>
+                    <div class="case-content">
+                        <div class="case-tag">🎒 独自旅行</div>
+                        <h4>“一个人的日本之旅，安全又充实”</h4>
+                        <p class="case-author">王小姐 · 上海</p>
+                        <p class="case-desc">第一次独自出国，有点害怕。智旅的行程把交通、住宿都安排得很好，让我玩得很放心。</p>
+                        <div class="case-stats">
+                            <span>🗺️ 10天行程</span>
+                            <span>⭐ 5星评价</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>关于智旅</h3>
+                <p>智旅是一个基于AI技术的个性化智能旅游行程规划平台，致力于为每位用户提供最优质的旅行体验。</p>
+            </div>
+            <div class="footer-section">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="plan.html">行程规划</a></li>
+                    <li><a href="destinations.html">目的地</a></li>
+                    <li><a href="community.html">社区</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>联系我们</h3>
+                <ul>
+                    <li>📧 contact@zhilv.com</li>
+                    <li>📱 400-123-4567</li>
+                    <li>📍 北京市朝阳区xxx大厦</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="social-links">
+                    <a href="#">微信</a>
+                    <a href="#">微博</a>
+                    <a href="#">抖音</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 智旅旅游规划平台. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

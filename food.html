@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美食推荐 - 智旅</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">智旅</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">首页</a>
+                <a href="plan.html">行程规划</a>
+                <a href="destinations.html">目的地</a>
+                <a href="budget.html">预算计算</a>
+                <a href="my-trips.html">我的行程</a>
+                <a href="community.html">社区</a>
+                <a href="hotels.html">酒店</a>
+                <a href="food.html">美食</a>
+                <a href="guides.html">攻略</a>
+            </nav>
+            <a href="profile.html" class="btn-primary" style="text-decoration: none; display: inline-block;">个人中心</a>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>🍜 美食探索</h1>
+            <p>发现世界各地的地道美食</p>
+        </div>
+    </section>
+
+    <!-- 美食分类 -->
+    <section class="food-categories">
+        <div class="categories-container">
+            <button class="category-btn active">全部美食</button>
+            <button class="category-btn">🍣 日料</button>
+            <button class="category-btn">🍝 西餐</button>
+            <button class="category-btn">🥘 东南亚</button>
+            <button class="category-btn">🌮 美式</button>
+            <button class="category-btn">🥐 法餐</button>
+            <button class="category-btn">🍕 意大利</button>
+            <button class="category-btn">🥙 中东</button>
+        </div>
+    </section>
+
+    <!-- 美食网格 -->
+    <section class="food-grid-section">
+        <div class="food-container">
+            <div class="food-card">
+                <div class="food-image food-img-1"></div>
+                <div class="food-content">
+                    <div class="food-badge">米其林⭐⭐</div>
+                    <h3>寿司大</h3>
+                    <p class="food-location">📍 日本·东京筑地市场</p>
+                    <p class="food-desc">正宗江户前寿司，新鲜海鲜每日直送</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.9</span>
+                        <span class="food-price">¥¥¥</span>
+                        <span class="food-type">日料</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image food-img-2"></div>
+                <div class="food-content">
+                    <div class="food-badge">人气推荐</div>
+                    <h3>一兰拉面</h3>
+                    <p class="food-location">📍 日本·全国连锁</p>
+                    <p class="food-desc">独特的一人位设计，专注享受美味豚骨拉面</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.7</span>
+                        <span class="food-price">¥¥</span>
+                        <span class="food-type">拉面</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image food-img-3"></div>
+                <div class="food-content">
+                    <div class="food-badge">米其林⭐⭐⭐</div>
+                    <h3>银塔餐厅</h3>
+                    <p class="food-location">📍 法国·巴黎拉丁区</p>
+                    <p class="food-desc">百年历史的法式顶级餐厅，塞纳河畔美景</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.8</span>
+                        <span class="food-price">¥¥¥¥</span>
+                        <span class="food-type">法餐</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image food-img-4"></div>
+                <div class="food-content">
+                    <div class="food-badge">网红打卡</div>
+                    <h3>Lady M</h3>
+                    <p class="food-location">📍 美国·纽约</p>
+                    <p class="food-desc">千层蛋糕鼻祖，每一层都是艺术品</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.6</span>
+                        <span class="food-price">¥¥¥</span>
+                        <span class="food-type">甜品</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image food-img-5"></div>
+                <div class="food-content">
+                    <div class="food-badge">地道美食</div>
+                    <h3>Warung Biah Biah</h3>
+                    <p class="food-location">📍 印尼·巴厘岛乌布</p>
+                    <p class="food-desc">传统巴厘岛料理，香料味道浓郁</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.5</span>
+                        <span class="food-price">¥</span>
+                        <span class="food-type">印尼菜</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image food-img-6"></div>
+                <div class="food-content">
+                    <div class="food-badge">必吃榜</div>
+                    <h3>Shake Shack</h3>
+                    <p class="food-location">📍 美国·纽约</p>
+                    <p class="food-desc">美式汉堡的天花板，超级多汁的肉饼</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.4</span>
+                        <span class="food-price">¥¥</span>
+                        <span class="food-type">汉堡</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image food-img-7"></div>
+                <div class="food-content">
+                    <div class="food-badge">当地特色</div>
+                    <h3>鸟贵族居酒屋</h3>
+                    <p class="food-location">📍 日本·东京新宿</p>
+                    <p class="food-desc">平价居酒屋，烤串和清酒的完美搭配</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.6</span>
+                        <span class="food-price">¥¥</span>
+                        <span class="food-type">居酒屋</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image food-img-8"></div>
+                <div class="food-content">
+                    <div class="food-badge">早餐推荐</div>
+                    <h3>Café de Flore</h3>
+                    <p class="food-location">📍 法国·巴黎圣日耳曼</p>
+                    <p class="food-desc">百年咖啡馆，享受地道法式早餐</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.7</span>
+                        <span class="food-price">¥¥¥</span>
+                        <span class="food-type">咖啡厅</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image food-img-9"></div>
+                <div class="food-content">
+                    <div class="food-badge">地道美食</div>
+                    <h3>河口湖面</h3>
+                    <p class="food-location">📍 日本·山梨县</p>
+                    <p class="food-desc">日本三大面之一，面条粗犷有劲道</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.8</span>
+                        <span class="food-price">¥¥</span>
+                        <span class="food-type">面食</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image food-img-10"></div>
+                <div class="food-content">
+                    <div class="food-badge">网红店</div>
+                    <h3>Blue Bottle Coffee</h3>
+                    <p class="food-location">📍 美国·旧金山</p>
+                    <p class="food-desc">精品咨啡馆，手冲咨啡爱好者必打卡</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.7</span>
+                        <span class="food-price">¥¥¥</span>
+                        <span class="food-type">咨啡</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image food-img-11"></div>
+                <div class="food-content">
+                    <div class="food-badge">必吃榜</div>
+                    <h3>昆明过桥米线</h3>
+                    <p class="food-location">📍 中国·云南</p>
+                    <p class="food-desc">云南特色小吃，汤鲜味美</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.6</span>
+                        <span class="food-price">¥¥</span>
+                        <span class="food-type">小吃</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image food-img-12"></div>
+                <div class="food-content">
+                    <div class="food-badge">美味</div>
+                    <h3>Mistral</h3>
+                    <p class="food-location">📍 法国·马赛</p>
+                    <p class="food-desc">法式地中海料理，海鲜新鲜</p>
+                    <div class="food-info">
+                        <span class="food-rating">⭐ 4.8</span>
+                        <span class="food-price">¥¥¥¥</span>
+                        <span class="food-type">海鲜</span>
+                    </div>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>关于智旅</h3>
+                <p>智旅是一个基于AI技术的个性化智能旅游行程规划平台，致力于为每位用户提供最优质的旅行体验。</p>
+            </div>
+            <div class="footer-section">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="plan.html">行程规划</a></li>
+                    <li><a href="destinations.html">目的地</a></li>
+                    <li><a href="community.html">社区</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>联系我们</h3>
+                <ul>
+                    <li>📧 contact@zhilv.com</li>
+                    <li>📱 400-123-4567</li>
+                    <li>📍 北京市朝阳区xxx大厦</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="social-links">
+                    <a href="#">微信</a>
+                    <a href="#">微博</a>
+                    <a href="#">抖音</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 智旅旅游规划平台. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

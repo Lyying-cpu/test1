@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旅行笔记 - 智旅</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="window.location.href='index.html'">
+                <span class="logo-icon">✈️</span>
+                <span>智旅</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">首页</a>
+                <a href="plan.html">规划行程</a>
+                <a href="destinations.html">目的地</a>
+                <a href="hotels.html">酒店预订</a>
+                <a href="community.html">旅行社区</a>
+                <a href="notes.html" style="color: var(--primary-color);">旅行笔记</a>
+                <a href="profile.html">个人中心</a>
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主内容区 -->
+    <main style="margin-top: 80px; min-height: calc(100vh - 80px); background: var(--bg-light);">
+        <!-- 页面标题区 -->
+        <section style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 4rem 2rem; text-align: center; color: white;">
+            <div style="max-width: 1200px; margin: 0 auto;">
+                <h1 style="font-size: 3rem; font-weight: 800; margin-bottom: 1rem; animation: fadeInUp 0.8s ease;">
+                    📝 旅行笔记
+                </h1>
+                <p style="font-size: 1.2rem; opacity: 0.95; animation: fadeInUp 0.8s ease 0.2s backwards;">
+                    记录每一次旅行的美好瞬间
+                </p>
+            </div>
+        </section>
+
+        <!-- 工具栏 -->
+        <section style="max-width: 1200px; margin: 2rem auto; padding: 0 2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <button class="filter-btn active" data-filter="all">全部笔记</button>
+                    <button class="filter-btn" data-filter="public">公开</button>
+                    <button class="filter-btn" data-filter="private">私密</button>
+                </div>
+                <button class="btn-primary" onclick="openNoteModal()">
+                    ➕ 写新笔记
+                </button>
+            </div>
+        </section>
+
+        <!-- 笔记列表 -->
+        <section style="max-width: 1200px; margin: 0 auto 4rem; padding: 0 2rem;">
+            <div id="notesGrid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 2rem;">
+                <!-- 笔记卡片将通过JavaScript动态生成 -->
+            </div>
+            <div id="emptyState" style="display: none; text-align: center; padding: 4rem 2rem;">
+                <div style="font-size: 5rem; margin-bottom: 1rem;">📔</div>
+                <h3 style="font-size: 1.5rem; color: var(--text-light); margin-bottom: 1rem;">还没有旅行笔记</h3>
+                <p style="color: var(--text-light); margin-bottom: 2rem;">开始记录你的旅行故事吧！</p>
+                <button class="btn-primary" onclick="openNoteModal()">写第一篇笔记</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- 新建/编辑笔记模态框 -->
+    <div id="noteModal" class="modal">
+        <div class="modal-content" style="max-width: 800px; max-height: 90vh; overflow-y: auto;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 2px solid var(--bg-light);">
+                <h2 id="modalTitle" style="font-size: 1.8rem; font-weight: 700;">写新笔记</h2>
+                <span onclick="closeNoteModal()" style="cursor: pointer; font-size: 2rem; color: var(--text-light); transition: color 0.3s;">&times;</span>
+            </div>
+            
+            <form id="noteForm" onsubmit="saveNote(event)">
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--text-dark);">标题 *</label>
+                    <input type="text" id="noteTitle" required placeholder="给这篇笔记起个标题..." 
+                           style="width: 100%; padding: 0.75rem; border: 2px solid #e5e7eb; border-radius: 0.5rem; font-size: 1rem; transition: border-color 0.3s;">
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--text-dark);">目的地</label>
+                    <input type="text" id="noteLocation" placeholder="例如：日本东京" 
+                           style="width: 100%; padding: 0.75rem; border: 2px solid #e5e7eb; border-radius: 0.5rem; font-size: 1rem; transition: border-color 0.3s;">
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--text-dark);">日期</label>
+                    <input type="date" id="noteDate" 
+                           style="width: 100%; padding: 0.75rem; border: 2px solid #e5e7eb; border-radius: 0.5rem; font-size: 1rem; transition: border-color 0.3s;">
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--text-dark);">笔记内容 *</label>
+                    <textarea id="noteContent" required rows="10" placeholder="记录下你的旅行故事、感受、tips..." 
+                              style="width: 100%; padding: 0.75rem; border: 2px solid #e5e7eb; border-radius: 0.5rem; font-size: 1rem; resize: vertical; font-family: inherit; transition: border-color 0.3s;"></textarea>
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--text-dark);">标签</label>
+                    <input type="text" id="noteTags" placeholder="美食, 景点, 住宿（用逗号分隔）" 
+                           style="width: 100%; padding: 0.75rem; border: 2px solid #e5e7eb; border-radius: 0.5rem; font-size: 1rem; transition: border-color 0.3s;">
+                </div>
+
+                <div style="margin-bottom: 2rem;">
+                    <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                        <input type="checkbox" id="notePublic" 
+                               style="width: 18px; height: 18px; cursor: pointer; accent-color: var(--primary-color);">
+                        <span style="font-weight: 600; color: var(--text-dark);">公开此笔记（其他用户可以在社区看到）</span>
+                    </label>
+                </div>
+
+                <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+                    <button type="button" class="btn-secondary" onclick="closeNoteModal()">取消</button>
+                    <button type="submit" class="btn-primary">保存笔记</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 查看笔记详情模态框 -->
+    <div id="viewModal" class="modal">
+        <div class="modal-content" style="max-width: 800px; max-height: 90vh; overflow-y: auto;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem;">
+                <div style="flex: 1;">
+                    <h2 id="viewTitle" style="font-size: 2rem; font-weight: 700; margin-bottom: 1rem;"></h2>
+                    <div id="viewMeta" style="display: flex; gap: 1.5rem; flex-wrap: wrap; color: var(--text-light); font-size: 0.95rem;"></div>
+                </div>
+                <span onclick="closeViewModal()" style="cursor: pointer; font-size: 2rem; color: var(--text-light); transition: color 0.3s; margin-left: 1rem;">&times;</span>
+            </div>
+
+            <div id="viewTags" style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2rem;"></div>
+
+            <div id="viewContent" style="line-height: 1.8; font-size: 1.05rem; color: var(--text-dark); white-space: pre-wrap; margin-bottom: 2rem;"></div>
+
+            <div style="display: flex; gap: 1rem; justify-content: flex-end; padding-top: 1.5rem; border-top: 2px solid var(--bg-light);">
+                <button class="btn-secondary" onclick="editNote()">✏️ 编辑</button>
+                <button class="btn-secondary" style="color: #ef4444; border-color: #ef4444;" onclick="deleteNote()">🗑️ 删除</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="notes.js"></script>
+</body>
+</html>

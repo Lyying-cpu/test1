@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旅行攻略 - 智旅</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">智旅</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">首页</a>
+                <a href="plan.html">行程规划</a>
+                <a href="destinations.html">目的地</a>
+                <a href="budget.html">预算计算</a>
+                <a href="my-trips.html">我的行程</a>
+                <a href="community.html">社区</a>
+                <a href="hotels.html">酒店</a>
+                <a href="food.html">美食</a>
+                <a href="guides.html">攻略</a>
+            </nav>
+            <a href="profile.html" class="btn-primary" style="text-decoration: none; display: inline-block;">个人中心</a>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>📖 旅行攻略</h1>
+            <p>详细的旅游指南，让您的旅行更轻松</p>
+        </div>
+    </section>
+
+    <!-- 攻略分类 -->
+    <section class="guides-categories">
+        <div class="categories-container">
+            <button class="category-btn active">热门攻略</button>
+            <button class="category-btn">签证指南</button>
+            <button class="category-btn">交通攻略</button>
+            <button class="category-btn">住宿推荐</button>
+            <button class="category-btn">省钱技巧</button>
+            <button class="category-btn">安全贴士</button>
+        </div>
+    </section>
+
+    <!-- 攻略列表 -->
+    <section class="guides-list">
+        <div class="guides-container">
+            <div class="guide-card-featured">
+                <div class="guide-featured-image guide-feat-1"></div>
+                <div class="guide-featured-content">
+                    <div class="guide-badge">🔥 热门</div>
+                    <h2>2025东京完全攻略 - 从签证到美食的一站式指南</h2>
+                    <p>这篇攻略将带您深入了解东京旅行的方方面面，包括签证办理、交通指南、必游景点、美食推荐、购物天堂等...</p>
+                    <div class="guide-meta">
+                        <span>👨 旅行专家团队</span>
+                        <span>📅 2025-10-20</span>
+                        <span>👁️ 25.6k 阅读</span>
+                        <span>⏱️ 15分钟阅读</span>
+                    </div>
+                    <button class="btn-primary">阅读全文</button>
+                </div>
+            </div>
+
+            <div class="guides-grid">
+                <div class="guide-card">
+                    <div class="guide-image guide-img-1"></div>
+                    <div class="guide-content">
+                        <div class="guide-tag">签证指南</div>
+                        <h3>日本签证办理完全指南</h3>
+                        <p>详细介绍日本签证的类型、所需材料、办理流程和注意事项...</p>
+                        <div class="guide-stats">
+                            <span>📖 12k 阅读</span>
+                            <span>⏱️ 8分钟</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-image guide-img-2"></div>
+                    <div class="guide-content">
+                        <div class="guide-tag">交通攻略</div>
+                        <h3>欧洲火车通票使用指南</h3>
+                        <p>Eurail Pass的购买、使用技巧和省钱策略...</p>
+                        <div class="guide-stats">
+                            <span>📖 8.5k 阅读</span>
+                            <span>⏱️ 10分钟</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-image guide-img-3"></div>
+                    <div class="guide-content">
+                        <div class="guide-tag">住宿推荐</div>
+                        <h3>如何预订性价比最高的酒店</h3>
+                        <p>分享预订酒店的时机、平台选择和砍价技巧...</p>
+                        <div class="guide-stats">
+                            <span>📖 15.2k 阅读</span>
+                            <span>⏱️ 6分钟</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-image guide-img-4"></div>
+                    <div class="guide-content">
+                        <div class="guide-tag">省钱技巧</div>
+                        <h3>穷游欧洲：30天只花1万元</h3>
+                        <p>亲身实践的省钱攻略，包括交通、住宿、饮食各方面...</p>
+                        <div class="guide-stats">
+                            <span>📖 22.3k 阅读</span>
+                            <span>⏱️ 12分钟</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-image guide-img-5"></div>
+                    <div class="guide-content">
+                        <div class="guide-tag">安全贴士</div>
+                        <h3>女生独自旅行安全指南</h3>
+                        <p>专为女性旅行者准备的安全建议和应急措施...</p>
+                        <div class="guide-stats">
+                            <span>📖 18.7k 阅读</span>
+                            <span>⏱️ 9分钟</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-image guide-img-6"></div>
+                    <div class="guide-content">
+                        <div class="guide-tag">摄影技巧</div>
+                        <h3>旅行摄影入门：手机也能拍大片</h3>
+                        <p>不需要专业设备，用手机记录旅行中的美好瞬间...</p>
+                        <div class="guide-stats">
+                            <span>📖 11.4k 阅读</span>
+                            <span>⏱️ 7分钟</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-image guide-img-7"></div>
+                    <div class="guide-content">
+                        <div class="guide-tag">行李打包</div>
+                        <h3>极简打包术：一个背包走天下</h3>
+                        <p>教你如何用最少的行李完成长途旅行...</p>
+                        <div class="guide-stats">
+                            <span>📖 9.8k 阅读</span>
+                            <span>⏱️ 5分钟</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-image guide-img-8"></div>
+                    <div class="guide-content">
+                        <div class="guide-tag">文化礼仪</div>
+                        <h3>各国旅行礼仪和禁忌</h3>
+                        <p>了解不同国家的文化习俗，避免尴尬...</p>
+                        <div class="guide-stats">
+                            <span>📖 13.2k 阅读</span>
+                            <span>⏱️ 11分钟</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-image guide-img-9"></div>
+                    <div class="guide-content">
+                        <div class="guide-tag">美食探索</div>
+                        <h3>寻找当地美食的5个技巧</h3>
+                        <p>如何避开游客餐厅，找到地道的当地美食...</p>
+                        <div class="guide-stats">
+                            <span>📖 16.5k 阅读</span>
+                            <span>⏱️ 6分钟</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>关于智旅</h3>
+                <p>智旅是一个基于AI技术的个性化智能旅游行程规划平台，致力于为每位用户提供最优质的旅行体验。</p>
+            </div>
+            <div class="footer-section">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="plan.html">行程规划</a></li>
+                    <li><a href="destinations.html">目的地</a></li>
+                    <li><a href="community.html">社区</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>联系我们</h3>
+                <ul>
+                    <li>📧 contact@zhilv.com</li>
+                    <li>📱 400-123-4567</li>
+                    <li>📍 北京市朝阳区xxx大厦</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="social-links">
+                    <a href="#">微信</a>
+                    <a href="#">微博</a>
+                    <a href="#">抖音</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 智旅旅游规划平台. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
